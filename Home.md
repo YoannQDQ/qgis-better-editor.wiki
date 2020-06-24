@@ -9,3 +9,4 @@ Roadmap
 - **1.5.0**: Smart parenthesis, quote, brackets, braces (auto insert and delete)
 - **1.6.0**: Better search engine
 - **1.7.0**: Color themes collection (Monokai, etc.)
+- **2.0.0**: Do not rely on the old Editor anymore (no more monkey patching) as to not break if the QGIS editor changes
