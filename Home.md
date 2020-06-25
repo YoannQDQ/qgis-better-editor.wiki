@@ -3,7 +3,7 @@ Current version: **1.2.0**
 Roadmap
 ---
 - **1.1.0**: Multiple Syntax Error checker (using [Jedi](https://github.com/davidhalter/jedi))
-- **1.2.0**: Format on save
+- **1.2.0**: Format on save :point_left:
 - **1.3.0**: Smart autocompletion (using [Jedi](https://github.com/davidhalter/jedi))
 - **1.4.0**: Multi cursor editing
 - **1.5.0**: Smart parenthesis, quote, brackets, braces (auto insert and delete)
